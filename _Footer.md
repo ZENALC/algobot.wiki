@@ -1,1 +1,1 @@
-Algobot
+Algobot Wiki
