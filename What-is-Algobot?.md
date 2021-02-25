@@ -1,0 +1,1 @@
+Algobot is a cryptocurrency trading bot written in Python that employs a graphical user interface. 
