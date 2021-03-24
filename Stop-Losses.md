@@ -1,4 +1,4 @@
-# Supported stop losses
+# What type of stop loss types are supported?
 
 Algobot currently supports trailing and limit stop losses. 
 
