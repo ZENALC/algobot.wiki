@@ -1,6 +1,6 @@
 # Supported stop losses
 
-Algobot currently supports trailing and stop losses. 
+Algobot currently supports trailing and limit stop losses. 
 
 # What is a safety stop loss timer?
 
