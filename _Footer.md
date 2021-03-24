@@ -12,4 +12,4 @@ Algobot Wiki
 * [Technical Indicators](https://github.com/ZENALC/algobot/wiki/Technical-Indicators)
 * [Telegram Integration](https://github.com/ZENALC/algobot/wiki/Telegram-Integration)
 * [Tests](https://github.com/ZENALC/algobot/wiki/Tests)
-* [What is it?](https://github.com/ZENALC/algobot/wiki/What-is-Algobot%3F)
+* [What is Algobot?](https://github.com/ZENALC/algobot/wiki/What-is-Algobot%3F)
