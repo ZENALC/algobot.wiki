@@ -20,7 +20,7 @@ You can specify whether or not you'd like to be notified whenever the bot takes 
 
 ## Lower Interval Notification
 
-If you'd like to be informed of trends in a step down's interval, enable this setting. In other words, if you're using a data interval of 1 hour, this would send you notifications of trends in the 30 minute data interval.
+If you'd like to be informed of trends in a lower interval, enable this setting. In other words, if you're using a data interval of 1 hour, this would send you notifications of trends in the 30 minute data interval. Please note that if you're using a 1 minute data interval, this function will not do anything.
 
 ## Testing
 
