@@ -12,7 +12,7 @@ As this is an open-source project, it would be great to have other people collab
 
 ## Risks
 
-Cryptocurrencies are risky and volatile by nature. Algobot holds no responsibility whatsoever for any burdens faced from trading. It's recommended to do extensive simulations and backtests before starting to trade in the real market. 
+Cryptocurrencies are risky and volatile by nature. Algobot holds no responsibility whatsoever for any burdens, glitches, or bugs faced during trading. It's recommended to do extensive simulations and backtests before starting to trade in the real market. 
 
 ## Taxes
 
