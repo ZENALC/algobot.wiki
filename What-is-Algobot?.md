@@ -18,6 +18,10 @@ Cryptocurrencies are risky and volatile by nature. Algobot holds no responsibili
 
 Algobot currently does not provide any forms or paperwork regarding gains or losses. Please consult your broker for that information.
 
+## Scammers
+
+The base version of Algobot is free software. Anyone claiming to sell you this software is a fraud. 
+
 ## Exchanges
 
 Algobot currently only supports trading through the Binance exchange, but we will move on over to CCXT soon to support trading through more exchanges.
