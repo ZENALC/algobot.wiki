@@ -8,7 +8,7 @@ Visit Telegram then consult the BotFather. More information can be found [here](
 
 ## What can I do with the Telegram bot?
 
-You can enable trading and view current statistics from Telegram. 
+You can enable trading and view current statistics with the Telegram bot. 
 
 ## Scheduling 
 
