@@ -2,6 +2,10 @@
 
 To create a strategy, visit the algobot/strategies directory then create a subclass of the Strategy class in the same directory. 
 
+## How do I load the strategy?
+
+Algobot will load all strategies dynamically. Just make sure to have your strategy file in the algobot/strategies directory.
+
 ## How do I implement it?
 
 You'll need to implement a few functions for the strategy to work in conjunction with Algobot.
