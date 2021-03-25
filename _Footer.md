@@ -2,7 +2,7 @@ Algobot Wiki
 
 # [Home](https://github.com/ZENALC/algobot/wiki)
 * [Backtests](https://github.com/ZENALC/algobot/wiki/Backtests)
-* [Data](https://github.com/ZENALC/algobot/wiki/Data)
+* [Downloading Data](https://github.com/ZENALC/algobot/wiki/Data)
 * [Graphs](https://github.com/ZENALC/algobot/wiki/Graphs)
 * [Live Bot](https://github.com/ZENALC/algobot/wiki/Live-Bot)
 * [Simulations](https://github.com/ZENALC/algobot/wiki/Simulations)
