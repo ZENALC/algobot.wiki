@@ -8,7 +8,7 @@ A safety stop loss timer halts the bot and waits the specified amount of seconds
 
 ## What's a smart stop loss counter?
 
-If the market is truly volatile, and there's a reverse trend after a stop loss is triggered, if this counter is enabled, the bot will reenter its previous position.
+If the market is truly volatile, and there's a reverse trend after a stop loss is triggered, if this counter is enabled, the bot will reenter its previous position when the reverse trend is detected.
 
 ## What's a custom stop loss?
 
