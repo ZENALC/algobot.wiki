@@ -12,7 +12,7 @@ When the market is extremely volatile, and there's a reverse trend after a stop 
 
 ## What's a custom stop loss?
 
-A custom stop loss is nothing more than a fixed stop loss at a certain price. This takes precedence over all other parameters or strategies. If the price reaches a certain threshold that you specify, the bot will automatically exit position.
+A custom stop loss is nothing more than a fixed stop loss at a certain price. This takes precedence over all other parameters or strategies. If the price reaches a certain threshold that you specify, the bot will automatically exit its position.
 
 ## How do I add my own custom stop losses?
 
