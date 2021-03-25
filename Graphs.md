@@ -12,4 +12,4 @@ Untick the hover-line setting. This is not recommended as you'll lose access to 
 
 ## Can I not plot moving averages and other indicators in the graphs tab?
 
-Yes, you can untick that, though it is not recommended as the RAM taken is minuscule. 
+Yes, you can untick that, though it is not recommended as the extra RAM consumed is minuscule. 
