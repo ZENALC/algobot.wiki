@@ -1,6 +1,6 @@
 ## How do I download data?
 
-To download data, hover over the options setting on top, then select Miscellaneous. The CSV generation will pop up and you can configure your data to download there.
+To download data, hover over the options setting then select Miscellaneous. The CSV generation will pop up and you can configure your data to download there.
 
 ## What's the downloaded format?
 
