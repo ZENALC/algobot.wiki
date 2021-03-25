@@ -1,4 +1,4 @@
-## What's its purpose?
+## Purpose
 
 Algobot is a cryptocurrency trading bot written in Python that employs a graphical user interface. There are many services online that charge a fee for very basic trading strategies and some open source projects that are fully command-line based and not as user friendly. Algobot aims to solve those issues by providing a user-friendly interface that users can use to setup their own bots and trade in the cryptocurrency market. 
 
