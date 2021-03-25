@@ -20,7 +20,7 @@ Algobot currently does not provide any forms or paperwork regarding gains or los
 
 ## Scammers
 
-The base version of Algobot is free software. Anyone claiming to sell you this software is a fraud. 
+The base version of Algobot is and always will be free software. Please don't fall for scammers attempting to sell you the base version of Algobot.
 
 ## Exchanges
 
