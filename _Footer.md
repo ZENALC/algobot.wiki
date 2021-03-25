@@ -1,15 +1,1 @@
-Algobot Wiki
-
-# [Home](https://github.com/ZENALC/algobot/wiki)
-* [Backtests](https://github.com/ZENALC/algobot/wiki/Backtests)
-* [Data](https://github.com/ZENALC/algobot/wiki/Data)
-* [Graphs](https://github.com/ZENALC/algobot/wiki/Graphs)
-* [Live Bot](https://github.com/ZENALC/algobot/wiki/Live-Bot)
-* [Simulations](https://github.com/ZENALC/algobot/wiki/Simulations)
-* [Stop Losses](https://github.com/ZENALC/algobot/wiki/Stop-Losses)
-* [Strategies](https://github.com/ZENALC/algobot/wiki/Strategies)
-* [Take Profit](https://github.com/ZENALC/algobot/wiki/Take-Profit)
-* [Technical Indicators](https://github.com/ZENALC/algobot/wiki/Technical-Indicators)
-* [Telegram Integration](https://github.com/ZENALC/algobot/wiki/Telegram-Integration)
-* [Tests](https://github.com/ZENALC/algobot/wiki/Tests)
-* [What is Algobot?](https://github.com/ZENALC/algobot/wiki/What-is-Algobot%3F)
+ 
