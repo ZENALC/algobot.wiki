@@ -8,7 +8,7 @@ To run a backtest, visit the backtest tab and configure your backtest settings.
 4. Pick your starting balance. (this has no real effect since bot will go all in regardless)
 5. Pick your data precision. This is the accuracy to which the bot will perform calculations and round calculations. 
 6. Select whether or not you'd like to log trade information in your results file. (recommended to leave it on)
-7. Select whether or not you'd like to backtest margin trading as well. (selling short basically)
+7. Select whether or not you'd like to backtest margin trading as well.
 8. Visit the backtest period tab, and specify the dates you'd like to backtest. By default, this is the entirety of the data provided.
 
 ## How do I get the data?
@@ -18,3 +18,7 @@ You can either download the data which the bot will take care of, or you can imp
 ## How do I get strategies?
 
 You'll need to write your own strategies. Visit the strategy page for more information regarding that.
+
+## Can I backtest a hold?
+
+Yes. If you don't specify any strategies, the bot will only simulate a hold and show the end result.
