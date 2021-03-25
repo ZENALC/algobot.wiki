@@ -1,4 +1,4 @@
-## How to connect with Telegram?
+## How do I connect with Telegram?
 
 Visit the other configuration tab, then visit the Telegram tab and configure your Telegram bot's token and chat ID. 
 
