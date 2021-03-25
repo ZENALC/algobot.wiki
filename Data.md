@@ -4,7 +4,7 @@ To download data, hover over to the options setting then select Miscellaneous. T
 
 ## What's the downloaded format?
 
-All downloaded data is generate in a CSV format.
+All downloaded data is generated in a CSV format.
 
 ## What are my options in terms of download preferences?
 
