@@ -5,6 +5,7 @@ Algobot Wiki
 * [Downloads](https://github.com/ZENALC/algobot/wiki/Downloads)
 * [Graphs](https://github.com/ZENALC/algobot/wiki/Graphs)
 * [Live Bot](https://github.com/ZENALC/algobot/wiki/Live-Bot)
+* [Optimizer](https://github.com/ZENALC/algobot/wiki/Optimizer)
 * [Simulations](https://github.com/ZENALC/algobot/wiki/Simulations)
 * [Stop Losses](https://github.com/ZENALC/algobot/wiki/Stop-Losses)
 * [Strategies](https://github.com/ZENALC/algobot/wiki/Strategies)
