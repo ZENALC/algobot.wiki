@@ -213,7 +213,7 @@ Great. Simple enough? Now, let's implement the final, but the most important fun
     def get_trend(self, data: Union[List[dict], Data] = None, log_data: bool = False):
         data_obj = data
 
-        if type(data) != Data:
+        if type(data) == Data:
             data = data.data + [data.current_values]
 
         # Gathering the actual indicator values here.
