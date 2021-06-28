@@ -184,7 +184,7 @@ Excellent, now we need to let the GUI know what type of parameters they are. Her
         return [
             ('Volatility Moving Average Periods', int),
             ('Volatility Moving Average Parameter', tuple, moving_average_parameters),
-            ('Volatility Moving Average Type', tuple, volatility_types),
+            ('Volatility Moving Average Type', tuple, moving_average_parameters),
             ('BB Coefficient', float),
             ('Volatility Type', tuple, volatility_types),
             ('Volatility Look Back Periods', int),
