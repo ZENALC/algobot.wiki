@@ -275,4 +275,4 @@ Great. Simple enough? Now, let's implement the final, but the most important fun
         return self.trend
 ```
 
-You can view the full strategy here.
+You can view the full strategy code here.
