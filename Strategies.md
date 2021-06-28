@@ -28,4 +28,4 @@ If your strategy has the ability to be more extensible, make it dynamic by setti
 
 ## Sample strategy
 
-Check out a tutorial on how to create a sample strategy here.
+Check out a tutorial on how to create a sample strategy [here](https://github.com/ZENALC/algobot/wiki/Sample-Strategy).
