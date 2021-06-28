@@ -1,4 +1,4 @@
-Let's create a sample strategy so we can get up-and-running.
+## Let's create a sample strategy so we can get up-and-running.
 
 This is going to be an extremely simple example that leverages Bollinger Bands and two moving averages.
 
