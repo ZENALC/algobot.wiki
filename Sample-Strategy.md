@@ -275,7 +275,7 @@ Great. Simple enough? Now, let's implement the final, but the most important fun
         return self.trend
 ```
 
-You can view the full strategy code here.
+You can view the full strategy code [here](https://github.com/ZENALC/algobot/blob/master/algobot/strategies/sample.py) with commented documentation and typing hints.
 
 ## Hiding this strategy.
 
