@@ -151,3 +151,9 @@ Next, we need to override the get_params() functions. All this is doing is retur
             self.ma_moving_average_2
         ]
 
+Excellent, now we need to let the GUI know what type of parameters they are. Here's an example:
+
+
+
+By the way, note that these are defined in the order of our inputs! Very important to make sure you define them in the same order.
+
