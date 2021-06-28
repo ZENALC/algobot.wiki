@@ -279,4 +279,4 @@ You can view the full strategy code [here](https://github.com/ZENALC/algobot/blo
 
 ## Hiding this strategy.
 
-If you want to hide this strategy, just rename it to "Sample" as opposed to "Sample Example". Algobot will ignore all strategies named "Sample" by default.
+If you want to hide this strategy, just rename it to "Sample" as opposed to "Sample Example". Algobot will ignore all strategies named "Sample" by default. It's hidden by default, so if you want to experiment with this strategy, rename it something other than "Sample".
