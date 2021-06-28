@@ -12,7 +12,7 @@ Let's starting thinking about our strategy. Since we are using both moving avera
 
 Our Bollinger Bands will have the following inputs.
 
-* Moving Average Periods (the number, so SMA(5) for instance)
+* Moving Average Periods (the number, so for SMA(5) for instance, the periods would be 5)
 * Moving Average Parameter (high, low, open, close, etc)
 * Moving Average Type (SMA, WMA, EMA)
 * BB Coefficient (self-explanatory)
@@ -30,7 +30,7 @@ Next, since we are using moving averages as well, we'll need:
 
 ## Strategy Mechanism
 
-Let's for the sake of this example assume, our strategy is as follows:
+Let's for the sake of this example, assume our strategy is as follows:
 
 If the opening price is less than the lower band, then our trend is BULLISH.
 If the opening price is higher than the upper band, then our is trend is BEARISH.
