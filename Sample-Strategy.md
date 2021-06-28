@@ -1,14 +1,25 @@
-## Let's create a sample strategy so we can get up-and-running.
+# Sample Strategy
+
+## What type of strategy is this?
 
 This is going to be an extremely simple example that leverages Bollinger Bands and two moving averages.
 
-Let's starting thinking about our strategy. So, since we are employing Bollinger Bands, we will need inputs for the following:
+## Strategy Blueprint
 
-* Moving Average Periods
-* Moving Average Type
-* BB Coefficient
-* Volatility Type
-* Volatility Look Back Periods
+Let's starting thinking about our strategy. Since we are using both moving averages and Bollinger Bands, we'll need to define their inputs. 
+
+## Bollinger Band Inputs
+
+Our Bollinger Bands will have the following inputs.
+
+* Moving Average Periods (the number, so SMA(5) for instance)
+* Moving Average Parameter (high, low, open, close, etc)
+* Moving Average Type (SMA, WMA, EMA)
+* BB Coefficient (self-explanatory)
+* Volatility Type (Yang Zhang, Rogers Satchell, etc)
+* Volatility Look Back Periods (number of periods to look back)
+
+## Moving Average Inputs 
 
 Next, since we are using moving averages as well, we'll need:
 
@@ -16,6 +27,8 @@ Next, since we are using moving averages as well, we'll need:
 * Moving Average Parameter
 * Moving Average 1st Bound
 * Moving Average 2nd Bound
+
+## Strategy Mechanism
 
 Let's for the sake of this example assume, our strategy is as follows:
 
@@ -26,7 +39,9 @@ Next, we are leveraging moving averages too, so for that, if the 1st moving aver
 
 Makes sense? Sweet, let's start.
 
-So, we have 9 inputs in total, so our inputs list must be 9 in size. An easy trick we can use is (None,) * 9
+## Implementation
+
+So, we have 10 inputs in total, so our inputs list must be 10 in size. An easy trick we can use is (None,) * 10
 
 ```
 class SampleStrategy(Strategy):
@@ -34,18 +49,18 @@ class SampleStrategy(Strategy):
         super().__init__(name='Sample Example', parent=parent, precision=precision)
         self.description = "This is a sample strategy with Bollinger Bands."
         self.moving_average_periods = inputs[0]
-        self.moving_average_type = inputs[1]
-        self.bb_coefficient = inputs[2]
-        self.volatility_type = inputs[3]
-        self.volatility_look_back_periods = inputs[4]
-        self.ma_moving_average_type = inputs[5]
-        self.ma_moving_average_parameter = inputs[6]
-        self.ma_moving_average_1 = inputs[7]
-        self.ma_moving_average_2 = inputs[8]
-
+        self.moving_average_parameter = inputs[1]
+        self.moving_average_type = inputs[2]
+        self.bb_coefficient = inputs[3]
+        self.volatility_type = inputs[4]
+        self.volatility_look_back_periods = inputs[5]
+        self.ma_moving_average_type = inputs[6]
+        self.ma_moving_average_parameter = inputs[7]
+        self.ma_moving_average_1 = inputs[8]
+        self.ma_moving_average_2 = inputs[9]
 ```
 
-We've defined the __init__ method here, and we now successfully consumed the inputs. Next, let's give it access to things we want to plot in the graph. For the example, we want to plot the moving averages and the Bollinger bands. To do so, let's augment the __init__ method with this:
+We've defined the __init__ method here, and we now successfully consumed the inputs. Next, let's give it access to things we want to plot in the graph. For example, we want to plot the moving averages and the Bollinger bands. To do so, let's augment the __init__ method with this:
 
 ```
 def __init__:
@@ -61,7 +76,9 @@ def __init__:
         self.plotDict['Lower Band'] = [0, get_random_color()]
 ```
 
-Basically, we have added keys to our plot dictionary. The key is the legend, and the value is a list. In that list, the first item is the value followed by the color. In this example, we defined random colors and one green and red color, but if you'd like to have a specific color, you can provide the hex value. For instance, if you wanted green, you would input '00ff00' (as we did for the first moving average).
+Basically, we have added keys to our plot dictionary. The key is the legend, and the value is a list. In that list, the first item is the value followed by the color. 
+
+In this example, we defined random colors and one green and red color, but if you'd like to have a specific color, you can provide the hex value. For instance, if you wanted green, you would input '00ff00' (as we did for the first moving average).
 
 Excellent, we have added support for plotting. Now, let's augment our statistics window. To do so, let's add the following also in the __init__ method.
 
@@ -85,18 +102,19 @@ Great, now we should be done with the __init__ function. All in all, it should l
 
 ```
 class SampleStrategy(Strategy):
-    def __init__(self, parent=None, inputs: list = (None,) * 9, precision: int = 2):
+    def __init__(self, parent=None, inputs: list = (None,) * 10, precision: int = 2):
         super().__init__(name='Sample Example', parent=parent, precision=precision)
         self.description = "This is a sample strategy with Bollinger Bands."
         self.moving_average_periods = inputs[0]
-        self.moving_average_type = inputs[1]
-        self.bb_coefficient = inputs[2]
-        self.volatility_type = inputs[3]
-        self.volatility_look_back_periods = inputs[4]
-        self.ma_moving_average_type = inputs[5]
-        self.ma_moving_average_parameter = inputs[6]
-        self.ma_moving_average_1 = inputs[7]
-        self.ma_moving_average_2 = inputs[8]
+        self.moving_average_parameter = inputs[1]
+        self.moving_average_type = inputs[2]
+        self.bb_coefficient = inputs[3]
+        self.volatility_type = inputs[4]
+        self.volatility_look_back_periods = inputs[5]
+        self.ma_moving_average_type = inputs[6]
+        self.ma_moving_average_parameter = inputs[7]
+        self.ma_moving_average_1 = inputs[8]
+        self.ma_moving_average_2 = inputs[9]
 
         ma1 = f'{self.ma_moving_average_type}({self.ma_moving_average_1}) - {self.ma_moving_average_parameter}'
         ma2 = f'{self.ma_moving_average_type}({self.ma_moving_average_2}) - {self.ma_moving_average_parameter}'
@@ -111,6 +129,7 @@ class SampleStrategy(Strategy):
         self.strategyDict['general'] = {
             'Moving Average Periods BB': self.moving_average_periods,
             'Moving Average Type BB': self.moving_average_type,
+            'Moving Average parameter': self.moving_average_parameter,
             'BB Coefficient': self.bb_coefficient,
             'Volatility Type': self.volatility_type,
             'Volatility Look Back Periods': self.volatility_look_back_periods,
@@ -125,14 +144,15 @@ We will need to override the set_inputs() function. It's basically the same as t
 ```
     def set_inputs(self, inputs: list):
         self.moving_average_periods = inputs[0]
-        self.moving_average_type = inputs[1]
-        self.bb_coefficient = inputs[2]
-        self.volatility_type = inputs[3]
-        self.volatility_look_back_periods = inputs[4]
-        self.ma_moving_average_type = inputs[5]
-        self.ma_moving_average_parameter = inputs[6]
-        self.ma_moving_average_1 = inputs[7]
-        self.ma_moving_average_2 = inputs[8]
+        self.moving_average_parameter = inputs[1]
+        self.moving_average_type = inputs[2]
+        self.bb_coefficient = inputs[3]
+        self.volatility_type = inputs[4]
+        self.volatility_look_back_periods = inputs[5]
+        self.ma_moving_average_type = inputs[6]
+        self.ma_moving_average_parameter = inputs[7]
+        self.ma_moving_average_1 = inputs[8]
+        self.ma_moving_average_2 = inputs[9]
 ```
 Optimizers use this to reset values, so it's imperative that we define this.
 
@@ -141,6 +161,7 @@ Next, we need to override the get_params() functions. All this is doing is retur
     def get_params(self):
         return [
             self.moving_average_periods,
+            self.moving_average_parameter,
             self.moving_average_type,
             self.bb_coefficient,
             self.volatility_type,
@@ -153,7 +174,26 @@ Next, we need to override the get_params() functions. All this is doing is retur
 
 Excellent, now we need to let the GUI know what type of parameters they are. Here's an example:
 
+```
+    @staticmethod
+    def get_param_types():
+        moving_averages = ['SMA', 'EMA', 'WMA']
+        moving_average_parameters = ['High', 'Low', 'Open', 'Close', 'High/Low', 'Open/Close']
+        volatility_types = ['Yang Zhang (ZH)', 'Rogers Satchell (RS)', 'Garman-Klass (GK)', 'Parkinson', 'Basic']
 
+        return [
+            ('Volatility Moving Average Periods', int),
+            ('Volatility Moving Average Parameter', tuple, moving_average_parameters),
+            ('Volatility Moving Average Type', tuple, volatility_types),
+            ('BB Coefficient', float),
+            ('Volatility Type', tuple, volatility_types),
+            ('Volatility Look Back Periods', int),
+            ('Moving Average', tuple, moving_averages),
+            ('Moving Average Parameter', tuple, moving_average_parameters),
+            ('Moving Average 1', int),
+            ('Moving Average 2', int),
+        ]
+```
 
 By the way, note that these are defined in the order of our inputs! Very important to make sure you define them in the same order.
 
