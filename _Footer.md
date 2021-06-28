@@ -8,6 +8,7 @@ Algobot Wiki
 * [Optimizer](https://github.com/ZENALC/algobot/wiki/Optimizer)
 * [Simulations](https://github.com/ZENALC/algobot/wiki/Simulations)
 * [Stop Losses](https://github.com/ZENALC/algobot/wiki/Stop-Losses)
+* [Sample Strategy](https://github.com/ZENALC/algobot/wiki/Sample-Strategy)
 * [Strategies](https://github.com/ZENALC/algobot/wiki/Strategies)
 * [Take Profit](https://github.com/ZENALC/algobot/wiki/Take-Profit)
 * [Technical Indicators](https://github.com/ZENALC/algobot/wiki/Technical-Indicators)
