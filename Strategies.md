@@ -83,14 +83,29 @@ def __init__:
         ma1 = f'{self.ma_moving_average_type}({self.ma_moving_average_1}) - {self.ma_moving_average_parameter}'
         ma2 = f'{self.ma_moving_average_type}({self.ma_moving_average_2}) - {self.ma_moving_average_parameter}'
 
-        self.plotDict[ma1] = [0, get_random_color()]
-        self.plotDict[ma2] = [0, get_random_color()]
+        self.plotDict[ma1] = [0, '00ff00']
+        self.plotDict[ma2] = [0, 'FF0000']
 
         self.plotDict['Upper Band'] = [0, get_random_color()]
         self.plotDict['Middle Band'] = [0, get_random_color()]
         self.plotDict['Lower Band'] = [0, get_random_color()]
 ```
 
-Basically, we have added keys to our plot dictionary. The key is the legend, and the value is a list. In that list, the first item is the value followed by the color. In this example, we just defined random colors, but if you'd like to have a specific color, you can provide the hex value. For instance, if you wanted white, you would input 'ffffff'.
+Basically, we have added keys to our plot dictionary. The key is the legend, and the value is a list. In that list, the first item is the value followed by the color. In this example, we defined random colors and one green and red color, but if you'd like to have a specific color, you can provide the hex value. For instance, if you wanted green, you would input '00ff00' (as we did for the first moving average).
 
+Excellent, we have added support for plotting. Now, let's augment our statistics window. To do so, let's add the following also in the __init__ method.
+
+```
+def __init__():
+        ...
+        self.strategyDict['general'] = {
+            'Moving Average Periods BB': self.moving_average_periods,
+            'Moving Average Type BB': self.moving_average_type,
+            'BB Coefficient': self.bb_coefficient,
+            'Volatility Type': self.volatility_type,
+            'Volatility Look Back Periods': self.volatility_look_back_periods,
+            'Moving Average Type MA': self.ma_moving_average_type,
+            'Moving Average Parameter MA': self.ma_moving_average_parameter,
+        }
+```
 
