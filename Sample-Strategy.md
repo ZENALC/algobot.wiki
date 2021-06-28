@@ -197,3 +197,14 @@ Excellent, now we need to let the GUI know what type of parameters they are. Her
 
 By the way, note that these are defined in the order of our inputs! Very important to make sure you define them in the same order.
 
+Next, let's override the get_min_option_period() function. This function is basically ensuring the amount of minimum periods you need for the strategy to work. With this strategy for instance, the minimum periods you need is the maximum of moving average 1, moving average 2, and BB moving average, and the volatility look back periods. The highest number is the minimum periods required, right? Let's implement it:
+
+    def get_min_option_period(self) -> int:
+        return max([
+            self.moving_average_periods, 
+            self.ma_moving_average_1, 
+            self.ma_moving_average_2,
+            self.volatility_look_back_periods
+        ])
+
+Great. Simple enough? Now, let's implement the final, but the most important function, get_trend().
