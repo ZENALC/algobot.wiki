@@ -35,7 +35,7 @@ Let's for the sake of this example assume, our strategy is as follows:
 If the opening price is less than the lower band, then our trend is BULLISH.
 If the opening price is higher than the upper band, then our is trend is BEARISH.
 
-Next, we are leveraging moving averages too, so for that, if the 1st moving average is higher than the first one, we are bullish, and vice-versa.
+Next, we are leveraging moving averages too, so for that, if the 1st moving average is higher than the second one, we are bullish, and vice-versa.
 
 Makes sense? Sweet, let's start.
 
