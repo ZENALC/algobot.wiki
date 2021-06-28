@@ -45,7 +45,7 @@ So, we have 10 inputs in total, so our inputs list must be 10 in size. An easy t
 
 ```
 class SampleStrategy(Strategy):
-    def __init__(self, parent=None, inputs: list = (None,) * 9, precision: int = 2):
+    def __init__(self, parent=None, inputs: list = (None,) * 10, precision: int = 2):
         super().__init__(name='Sample Example', parent=parent, precision=precision)
         self.description = "This is a sample strategy with Bollinger Bands."
         self.moving_average_periods = inputs[0]
