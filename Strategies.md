@@ -109,3 +109,75 @@ def __init__():
         }
 ```
 
+This will show our inputs in the statistics window. Note that these are all 'static' values, meaning that they are not bound to change. This is intentional, as these are just for verification and aesthetic purposes. We'll set the actual dynamic values later in this tutorial.
+
+Great, now we should be done with the __init__ function. All in all, it should like something like:
+
+```
+class SampleStrategy(Strategy):
+    def __init__(self, parent=None, inputs: list = (None,) * 9, precision: int = 2):
+        super().__init__(name='Sample Example', parent=parent, precision=precision)
+        self.description = "This is a sample strategy with Bollinger Bands."
+        self.moving_average_periods = inputs[0]
+        self.moving_average_type = inputs[1]
+        self.bb_coefficient = inputs[2]
+        self.volatility_type = inputs[3]
+        self.volatility_look_back_periods = inputs[4]
+        self.ma_moving_average_type = inputs[5]
+        self.ma_moving_average_parameter = inputs[6]
+        self.ma_moving_average_1 = inputs[7]
+        self.ma_moving_average_2 = inputs[8]
+
+        ma1 = f'{self.ma_moving_average_type}({self.ma_moving_average_1}) - {self.ma_moving_average_parameter}'
+        ma2 = f'{self.ma_moving_average_type}({self.ma_moving_average_2}) - {self.ma_moving_average_parameter}'
+
+        self.plotDict[ma1] = [0, '00ff00']
+        self.plotDict[ma2] = [0, 'FF0000']
+
+        self.plotDict['Upper Band'] = [0, get_random_color()]
+        self.plotDict['Middle Band'] = [0, get_random_color()]
+        self.plotDict['Lower Band'] = [0, get_random_color()]
+
+        self.strategyDict['general'] = {
+            'Moving Average Periods BB': self.moving_average_periods,
+            'Moving Average Type BB': self.moving_average_type,
+            'BB Coefficient': self.bb_coefficient,
+            'Volatility Type': self.volatility_type,
+            'Volatility Look Back Periods': self.volatility_look_back_periods,
+            'Moving Average Type MA': self.ma_moving_average_type,
+            'Moving Average Parameter MA': self.ma_moving_average_parameter,
+        }
+```
+
+Now, let's move forward to the next required functions.
+
+We will need to override the set_inputs() function. It's basically the same as the one from the __init__. Take a look:
+```
+    def set_inputs(self, inputs: list):
+        self.moving_average_periods = inputs[0]
+        self.moving_average_type = inputs[1]
+        self.bb_coefficient = inputs[2]
+        self.volatility_type = inputs[3]
+        self.volatility_look_back_periods = inputs[4]
+        self.ma_moving_average_type = inputs[5]
+        self.ma_moving_average_parameter = inputs[6]
+        self.ma_moving_average_1 = inputs[7]
+        self.ma_moving_average_2 = inputs[8]
+```
+Optimizers use this to reset values, so it's imperative that we define this.
+
+Next, we need to override the get_params() functions. All this is doing is returning our parameters in a list.
+
+    def get_params(self):
+        return [
+            self.moving_average_periods,
+            self.moving_average_type,
+            self.bb_coefficient,
+            self.volatility_type,
+            self.volatility_look_back_periods,
+            self.ma_moving_average_type,
+            self.ma_moving_average_parameter,
+            self.ma_moving_average_1,
+            self.ma_moving_average_2
+        ]
+
