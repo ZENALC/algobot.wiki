@@ -208,3 +208,69 @@ Next, let's override the get_min_option_period() function. This function is basi
         ])
 
 Great. Simple enough? Now, let's implement the final, but the most important function, get_trend().
+
+```
+    def get_trend(self, data: Union[List[dict], Data] = None, log_data: bool = False):
+        data_obj = data
+
+        if type(data) != Data:
+            data = data.data + [data.current_values]
+
+        # Gathering the actual indicator values here.
+        ma1 = get_moving_average(moving_average=self.ma_moving_average_type,
+                                 moving_average_parameter=self.ma_moving_average_parameter,
+                                 moving_average_periods=self.ma_moving_average_1,
+                                 data=data)
+
+        ma2 = get_moving_average(moving_average=self.ma_moving_average_type,
+                                 moving_average_parameter=self.ma_moving_average_parameter,
+                                 moving_average_periods=self.ma_moving_average_2,
+                                 data=data)
+
+        lower_band, middle_band, upper_band = get_bollinger_bands(
+            bb_coefficient=self.bb_coefficient,
+            moving_average=self.moving_average_type,
+            moving_average_parameter=self.moving_average_parameter,
+            moving_average_periods=self.moving_average_periods,
+            volatility=self.volatility_type,
+            volatility_look_back_periods=self.volatility_look_back_periods,
+            data=data
+        )
+
+        prefix, interval = self.get_prefix_and_interval_type(data_obj)
+
+        # Note that we use the interval key, because we also have support for lower intervals.
+
+        # Now, let's these values in the statistics window.
+        self.strategyDict[interval][f'{prefix}Lower Band'] = lower_band
+        self.strategyDict[interval][f'{prefix}Middle Band'] = middle_band
+        self.strategyDict[interval][f'{prefix}Upper Band'] = upper_band
+
+        ma1_string = f'{self.ma_moving_average_type}({self.ma_moving_average_1}) - {self.ma_moving_average_parameter}'
+        ma2_string = f'{self.ma_moving_average_type}({self.ma_moving_average_2}) - {self.ma_moving_average_parameter}'
+
+        self.strategyDict[interval][ma1_string] = ma1
+        self.strategyDict[interval][ma2_string] = ma2
+
+        if interval == 'regular':  # Only plot for regular interval values.
+            # Note that the value of this dictionary is a list. The first contains the value and the second contains
+            # the color. We only want to change the value, so modify the first value (which is at the 0th index).
+            self.plotDict['Lower Band'][0] = lower_band
+            self.plotDict['Middle Band'][0] = middle_band
+            self.plotDict['Upper Band'][0] = upper_band
+            self.plotDict[ma1_string][0] = ma1
+            self.plotDict[ma2_string][0] = ma2
+
+        # Now, finally, the trend itself. The final value in our data is the latest one.
+
+        open_price = data[-1]['open']  # Get the latest open price.
+
+        if open_price < lower_band and ma1 > ma2:
+            self.trend = BULLISH
+        elif open_price > upper_band and ma1 < ma2:
+            self.trend = BEARISH
+        else:
+            self.trend = None
+
+        return self.trend
+```
