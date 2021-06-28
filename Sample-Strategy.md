@@ -41,6 +41,8 @@ Makes sense? Sweet, let's start.
 
 ## Implementation
 
+The full source code can be found below.
+
 So, we have 10 inputs in total, so our inputs list must be 10 in size. An easy trick we can use is (None,) * 10
 
 ```
