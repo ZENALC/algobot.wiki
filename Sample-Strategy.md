@@ -276,3 +276,7 @@ Great. Simple enough? Now, let's implement the final, but the most important fun
 ```
 
 You can view the full strategy code here.
+
+## Hiding this strategy.
+
+If you want to hide this strategy, just rename it to "Sample" as opposed to "Sample Example". Algobot will ignore all strategies named "Sample" by default.
