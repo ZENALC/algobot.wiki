@@ -17,7 +17,7 @@ You can either download the data which the bot will take care of, or you can imp
 
 ## How do I get strategies?
 
-You'll need to write your own strategies. Visit the strategy page for more information regarding that.
+You'll need to create your own strategies. Visit the strategy page for more information regarding that.
 
 ## Can I backtest a hold?
 
