@@ -1,4 +1,4 @@
-# This is no longer applicable. Visit the strategies page for more information.
+# This is no longer applicable. Visit the [strategy](https://github.com/ZENALC/algobot/wiki/Strategies) page for more information.
 
 ***
 
