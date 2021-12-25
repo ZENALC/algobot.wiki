@@ -1,5 +1,8 @@
 # This is no longer applicable. Visit the strategies page for more information.
 
+***
+
+
 # Sample Strategy
 
 ## What type of strategy is this?
