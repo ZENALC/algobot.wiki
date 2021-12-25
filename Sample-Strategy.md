@@ -1,8 +1,5 @@
 # This is no longer applicable. Visit the [strategy](https://github.com/ZENALC/algobot/wiki/Strategies) page for more information.
 
-***
-
-
 # Sample Strategy
 
 ## What type of strategy is this?
